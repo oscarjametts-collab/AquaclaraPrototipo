@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaClara · Transparencia hídrica territorial</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#inicio" aria-label="Inicio AquaClara">
+      <img src="assets/logo_aquaclara.png" alt="Logo AquaClara" />
+      <div><div class="brand-title">AquaClara</div><div class="brand-sub">Ver · Comprender · Proteger</div></div>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#inicio" class="active">Inicio</a>
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="#app-inmersiva">App inmersiva</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#datos">Datos</a>
+      <a href="#traductor">Traductor IA</a>
+      <a href="#repositorio">Repositorio</a>
+    </nav>
+    <div class="profilebox">
+      <select id="profileSelect" aria-label="Perfil de usuario">
+        <option value="incognito">🕵️‍♂️ Incógnito</option>
+        <option value="vecino">🙂 Vecin@</option>
+        <option value="admin">🦸‍♂️⚡ Admin</option>
+      </select>
+      <span class="trust">🛡️ Zero Trust verificado</span>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-logo-card"><img src="assets/logo_aquaclara.png" alt="Logo grande AquaClara" /></div>
+    <div class="hero-content">
+      <span class="kicker">💧 Servicio ciudadano de transparencia · Caso piloto Quilicura</span>
+      <h1>Agua visible, comunidad informada.</h1>
+      <p>Un prototipo académico de transparencia hídrica territorial para que vecinos y dirigentes de Quilicura puedan comprender información pública sobre agua, energía y centros de datos sin depender de lenguaje técnico.</p>
+      <div class="btnrow">
+        <a class="btn primary" href="#app-inmersiva">Entrar a la demo ciudadana →</a>
+        <a class="btn secondary" href="quienes-somos.html">Ver quiénes somos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid3">
+    <article class="card">
+      <h3>Problema</h3>
+      <p>La información sobre agua, energía y compromisos ambientales de los centros de datos suele estar dispersa, fragmentada o expresada en lenguaje técnico difícil de interpretar para la comunidad.</p>
+    </article>
+
+    <article class="card">
+      <h3>Usuario principal</h3>
+      <p>Vecino, vecina o dirigente vecinal de Quilicura que necesita entender información pública sobre centros de datos sin formación técnica especializada.</p>
+    </article>
+
+    <article class="card" id="profileCard">
+      <h3 id="profileTitle">🕵️‍♂️ Modo incógnito</h3>
+      <p id="profileDesc">Navegas sin registro. Puedes ver fuentes, copiar textos y probar el traductor ciudadano.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid2">
+    <article class="card">
+      <h3>Qué sabemos</h3>
+      <ul style="margin-top:10px; padding-left:18px; line-height:1.7;">
+        <li>Existe un centro de datos en Quilicura en operación desde 2015.</li>
+        <li>Existen reportes corporativos y fuentes públicas con información energética e hídrica.</li>
+        <li>La discusión sobre centros de datos y agua ya forma parte del debate público en Santiago.</li>
+        <li>La comunidad necesita información más clara y trazable para comprender el caso.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3>Qué no sabemos con certeza pública</h3>
+      <ul style="margin-top:10px; padding-left:18px; line-height:1.7;">
+        <li>El consumo exacto asociado a cada interacción individual de un usuario con IA.</li>
+        <li>La trazabilidad completa entre uso digital cotidiano y gasto hídrico territorial real.</li>
+        <li>Datos locales completamente desagregados y en tiempo real para Quilicura.</li>
+        <li>Información territorial homogénea que permita comparar fácilmente entre fuentes.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="app-inmersiva" class="section">
+  <div class="wrap">
+    <div class="section-head">
+  <div>
+    <h2>Vista integrada del caso piloto</h2>
+    <p>Este módulo muestra cómo AquaClara reúne contexto territorial, datos, fuentes y traducción asistida por IA en una experiencia única de uso ciudadano.</p>
+  </div>
+  <span class="tag blue">🧭 Prototipo navegable</span>
+</div>
+      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><div class="browser-url">https://app.aquaclara.cl/quilicura/demo-ciudadana</div></div>
+      <div class="browser-body">
+        <div class="inside-nav">
+          <button class="active" data-panel="resumen">Resumen</button>
+          <button data-panel="mapa">Mapa</button>
+          <button data-panel="datos">Datos</button>
+          <button data-panel="fuentes">Fuentes</button>
+        </div>
+        <div class="inside-panel active" id="panel-resumen">
+          <div class="grid3">
+            <div class="metric"><strong>2015</strong><span>Centro Quilicura entra en operación</span></div>
+            <div class="metric"><strong>2022</strong><span>Comienza proyecto de riego Maipo</span></div>
+            <div class="metric"><strong>2024</strong><span>Repositorio ciudadano actualizado</span></div>
+          </div>
+          <div class="card" style="margin-top:14px">
+  <h3>Lectura ciudadana</h3>
+  <p>AquaClara no reemplaza a la autoridad ni realiza fiscalización. Su función es ordenar fuentes, distinguir entre dato oficial, estimación y contexto periodístico, y ayudar a la comunidad a formular preguntas con mayor claridad.</p>
+</div>
+        </div>
+        <div class="inside-panel" id="panel-mapa"><p class="tag good">Mapa conceptual de Quilicura</p><div class="mapbox" style="height:280px;margin-top:12px"><button class="map-pin p1" data-info="Centro de datos: caso piloto para revisar información pública y reportes.">Centro de datos</button><button class="map-pin p2" data-info="Comunidad: personas que necesitan información clara para entender y preguntar.">Comunidad</button><button class="map-pin p3" data-info="Agua/territorio: contexto hídrico que debe ser explicado con fuentes.">Agua</button><div class="map-info">Haz clic en los marcadores.</div></div></div>
+        <div class="inside-panel" id="panel-datos"><div class="grid4"><div class="metric"><strong>398,2 ML</strong><span>Agua reportada 2023 en Impact Study</span></div><div class="metric"><strong>1,09</strong><span>PUE 2023 reportado</span></div><div class="metric"><strong>91%</strong><span>CFE 2023 reportado</span></div><div class="metric"><strong>260 ha</strong><span>Proyecto de riego Maipo</span></div></div></div>
+        <div class="inside-panel" id="panel-fuentes"><p>Repositorio con documentos para leer, copiar, descargar y traducir. Cada fuente conserva su enlace original para verificación.</p><a class="btn dark" href="#repositorio" style="margin-top:12px">Ir al repositorio completo</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mapa" class="section">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Mapa y visuales del caso</h2><p>Mapa conceptual y galería con imágenes extraídas de la presentación. La imagen del centro de datos se muestra en grande al hacer clic.</p></div><span class="tag good">🖼️ Imágenes integradas</span></div>
+    <div class="official-photo">
+      <div class="card"><img id="imageViewer" src="assets/ppt_images/presentacion_02.png" alt="Imagen del centro de datos usada en la presentación" /><p style="margin-top:12px">Vista principal. Haz clic en una imagen inferior para cambiar el visor.</p></div>
+      <div class="card"><h3>Mapa conceptual</h3><div class="mapbox"><button class="map-pin p1" data-info="<strong>Centro de datos:</strong> caso piloto Google Quilicura, operativo desde 2015 según página oficial.">Centro de datos</button><button class="map-pin p2" data-info="<strong>Comunidad:</strong> usuarios naturales, vecinos y vecinas de Quilicura que necesitan información comprensible.">Comunidad</button><button class="map-pin p3" data-info="<strong>Agua y territorio:</strong> contexto de sequía, recursos hídricos y preguntas públicas.">Agua</button><div class="map-info" id="mapInfo">Haz clic en un marcador para ver detalle.</div></div></div>
+    </div>
+    <div class="gallery" style="margin-top:14px">
+      <img src="assets/ppt_images/presentacion_02.png" alt="Centro de datos de referencia" />
+      <img src="assets/ppt_images/presentacion_03.png" alt="Reunión comunitaria" />
+      <img src="assets/ppt_images/presentacion_04.png" alt="Visualización agua y datos" />
+      <img src="assets/ppt_images/presentacion_07.png" alt="Representación centro de datos" />
+      <img src="assets/ppt_images/presentacion_08.png" alt="Mockup plataforma" />
+      <img src="assets/ppt_images/presentacion_06.png" alt="Customer journey del avance" />
+    </div>
+  </div>
+</section>
+
+<section id="datos" class="section">
+  <div class="wrap">
+    <div class="section-head">
+  <div>
+    <h2>Datos históricos y escenarios</h2>
+    <p>Los gráficos combinan información reportada por fuentes públicas o corporativas con escenarios simulados para explicar el problema de forma comprensible. Cada dato debe leerse según su nivel de trazabilidad.</p>
+  </div>
+  <span class="tag warn">⚠️ Prototipo sin medición territorial en tiempo real</span>
+</div>
+    <div class="controls card">
+      <label>Año: <strong id="yearLabel">2024</strong></label>
+      <input id="yearRange" type="range" min="2012" max="2028" value="2024" />
+      <label>Escenario:</label>
+      <select id="scenarioSelect"><option value="base">Base</option><option value="alto">Mayor demanda digital</option><option value="eficiencia">Mejora de eficiencia</option></select>
+      <span class="tag good">Integración conceptual de fuentes públicas: CNE / DGA / reportes</span>
+    </div>
+    <div class="grid4" style="margin-top:14px">
+      <div class="metric"><strong id="mCommunity">--</strong><span>Índice hídrico territorial simulado</span></div>
+      <div class="metric"><strong id="mGoogle">--</strong><span>Consumo reportado/estimado del caso</span></div>
+      <div class="metric"><strong id="mPressure">--</strong><span>Presión percibida</span></div>
+      <div class="metric"><strong id="mSources">--</strong><span>Trazabilidad pública</span></div>
+    </div>
+    <div class="chartwrap" style="margin-top:18px">
+      <div class="card chart-card"><h3>Contraste de indicadores</h3><div class="bars" id="dynamicBars"></div><p style="margin-top:14px">ML = millones de litros. Cuando no existe dato público desagregado, AquaClara muestra estimaciones o simulaciones explícitamente marcadas para fines explicativos.</p></div>
+      <div class="card chart-card"><h3>Serie y proyección</h3><svg class="linechart" id="lineSvg" viewBox="0 0 600 300"></svg><span class="tag blue">📈 Proyección estimada con Data Science</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="traductor" class="section">
+  <div class="wrap">
+    <div class="section-head">
+  <div>
+    <h2>Traductor IA</h2>
+    <p>Pega un extracto técnico desde una fuente del repositorio y obtén una interpretación en lenguaje ciudadano, con resumen y preguntas sugeridas para la comunidad.</p>
+  </div>
+  <span class="tag blue">🤖 Interpretación asistida por IA</span>
+</div>
+    <div class="translator">
+      <div class="card"><h3>Texto técnico o fuente</h3><textarea id="technicalText" placeholder="Pega aquí el texto copiado desde el repositorio o desde una fuente oficial..."></textarea><button class="btn dark" id="processBtn" style="margin-top:12px">Traducir a lenguaje ciudadano</button></div>
+      <div class="card">
+  <h3>Proceso de interpretación</h3>
+  <div class="steps">
+    <div class="step" id="s1">
+      <div class="stepicon">🔎</div>
+      <div>
+        <strong>1. Identificación de fuente</strong><br>
+        <span>Reconoce tipo de documento, año y naturaleza del dato.</span>
+      </div>
+    </div>
+    <div class="step" id="s2">
+      <div class="stepicon">🧠</div>
+      <div>
+        <strong>2. Interpretación asistida</strong><br>
+        <span>Separa dato reportado, contexto y supuestos del texto.</span>
+      </div>
+    </div>
+    <div class="step" id="s3">
+      <div class="stepicon">📝</div>
+      <div>
+        <strong>3. Resumen ciudadano</strong><br>
+        <span>Traduce el contenido a lenguaje claro y preguntas útiles.</span>
+      </div>
+    </div>
+  </div>
+  <div class="summary" id="summaryBox"><p id="summaryText"></p></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section id="repositorio" class="section">
+  <div class="wrap">
+    <div class="section-head">
+  <div>
+    <h2>Repositorio verificable</h2>
+    <p>Lee, copia, descarga y revisa fuentes oficiales, corporativas, gubernamentales y periodísticas. AquaClara busca que el usuario pueda verificar antes de interpretar.</p>
+  </div>
+  <span class="tag good">🛡️ Fuentes trazables y contrastables</span>
+</div>
+    <div class="repo-toolbar"><button class="chip active" data-filter="todos">Todos</button><button class="chip" data-filter="oficial">Google oficial</button><button class="chip" data-filter="empresa">Reportes empresa</button><button class="chip" data-filter="gobierno">Gobierno</button><button class="chip" data-filter="prensa">Prensa contexto</button></div>
+    <div id="repoList" class="docgrid"></div>
+  </div>
+</section>
+</main>
+
+<div class="assistant"><button class="assistant-btn" id="assistBtn">💬 Asistente Aqua</button><div class="assistant-panel" id="assistPanel"><strong>¿Necesitas ayuda?</strong><p>Te guío por escenarios acotados.</p><div class="quickq"><button data-q="empezar">¿Por dónde empiezo?</button><button data-q="fuentes">¿Cómo verifico documentos?</button><button data-q="datos">¿Qué significan los gráficos?</button><button data-q="ayuda">No encuentro lo que necesito</button></div><div class="answer" id="assistAnswer">Elige una pregunta.</div></div></div>
+<div class="modal" id="modal"><div class="modalbox"><h3 id="modalTitle">Documento</h3><pre class="modalpre" id="modalContent"></pre><button class="btn dark" id="closeModal">Cerrar</button></div></div>
+<div id="toast" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#071F4F;color:#fff;padding:12px 16px;border-radius:18px;box-shadow:var(--shadow);display:none;z-index:120;font-weight:900"></div>
+<footer class="footer">
+  <div class="wrap">
+    AquaClara · Prototipo académico de transparencia hídrica territorial · Datos simulados y estimados claramente marcados · Fuentes verificables · No reemplaza fiscalización oficial.
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
